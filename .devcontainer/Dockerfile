@@ -4,6 +4,7 @@ RUN apt-get update \
     && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
         binutils \
         ca-certificates \
+        ninja-build \
         curl \
         gpg \
         libc6-dev \
